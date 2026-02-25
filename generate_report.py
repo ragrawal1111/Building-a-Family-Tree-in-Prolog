@@ -328,9 +328,9 @@ for q in queries:
 doc.add_page_break()
 add_heading_styled('Appendix C: Prolog Output Screenshots')
 
-# Try multiple possible screenshot names
-for fname in ['prolog_output.png', 'prolog output.png', 'prolog_screenshot.png']:
-    add_screenshot(fname, 'Prolog Query Results')
+add_screenshot('success1_3.png', 'Queries 1-3: Children, Siblings, and Cousins')
+add_screenshot('success4-6.png', 'Queries 4-6: Grandchildren, Grandmother, and Descendants')
+add_screenshot('success_7-9.png', 'Queries 7-9: Ancestor, Uncle, and Cousins')
 
 # ============ SAVE ============
 output_path = os.path.join(BASE_DIR, 'Assignment8_Report.docx')
